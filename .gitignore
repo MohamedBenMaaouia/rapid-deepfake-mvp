@@ -1,0 +1,31 @@
+# Ignore temporary uploads and generated heatmaps
+temp_uploads/
+temp_heatmaps/
+
+# Python cache and byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dataset - never commit raw data (too large, licensing)
+data/
+../140k Real and Fake Faces/
+*.csv
+
+# MLflow local tracking store
+mlruns/
+mlartifacts/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp

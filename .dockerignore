@@ -1,0 +1,27 @@
+# Ignore temporary uploads and cache
+temp_uploads/
+temp_heatmaps/
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+.DS_Store
+
+# Ignore huge git history
+.git/
+.gitignore
+
+# Don't bake the dataset into the image (too large)
+data/
+*.csv
+
+# Don't bake MLflow runs into the image
+mlruns/
+mlartifacts/
+
+# Dev files
+.vscode/
+.idea/
+*.md

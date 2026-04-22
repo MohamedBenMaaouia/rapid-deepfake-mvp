@@ -1,0 +1,17 @@
+torch==2.2.2+cpu
+torchvision==0.17.2+cpu
+torchaudio==2.2.2+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+transformers
+opencv-python
+fastapi
+uvicorn
+streamlit
+pillow
+grad-cam
+python-multipart
+timm
+numpy<2
+albumentations
+scikit-learn
+mlflow
